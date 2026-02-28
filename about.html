@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <title>O nas – Stodoła Daleko od Szosy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Klimatyczne miejsce na wesele i imprezy okolicznościowe w okolicy Miasto. Rustykalnie, elegancko, z ogrodem.">
+  <link rel="icon" href="images/favicon.svg">
+  <meta property="og:image" content="images/og.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Strona główna">
+      <img src="images/LOGO.svg" alt="Stodoła Daleko od Szosy" class="logo">
+      </a>
+
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Otwórz menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Główna nawigacja">
+  <a href="index.html">Strona główna</a>
+  <a href="about.html" class="active">O nas</a>
+  <a href="gallery.html">Galeria</a>
+  <a href="contact.html">Kontakt</a>
+</nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container split">
+        <div>
+          <div class="section__head">
+            <h1>O nas</h1>
+            <p>Stodoła Daleko od Szosy to klimatyczna sala weselna w otoczeniu natury, stworzona z myślą o wyjątkowych uroczystościach. 
+            Naturalne drewno, światło i przestrzeń tworzą harmonijną atmosferę sprzyjającą świętowaniu najważniejszych chwil.
+          </p>
+          </div>
+          <p>
+          To miejsce, w którym rustykalny charakter łączy się z komfortem i elegancją. 
+          Dbamy o każdy detal, aby każda uroczystość była dopracowana i pełna wyjątkowych emocji.
+          <p>
+          <p>
+           
+          </p>
+          <div class="form-actions">
+            <a class="btn" href="contact.html">Zapytaj o termin</a>
+            <a class="btn btn--ghost" href="gallery.html">Zobacz zdjęcia</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/o_nas.JPG" alt="Zdjęcie obiektu (placeholder)">
+          <p class="small" style="margin-top:.8rem;"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <p class="footer-title">Stodoła Daleko od Szosy</p>
+      <p class="small">Wschodnia 4, 21-570 Drelów</p>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">Zaobserwuj nas</p>
+
+      <a class="footer-link" target="_blank" rel="noopener"
+         href="https://www.instagram.com/">
+        <i data-lucide="instagram" class="footer-icon"></i>
+        Instagram
+      </a>
+
+      <a class="footer-link" target="_blank" rel="noopener"
+         href="https://facebook.com/TWOJ_PROFIL">
+        <i data-lucide="facebook" class="footer-icon"></i>
+        Facebook
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">Skontaktuj się</p>
+
+      <a class="footer-link" href="stodola.dos@gmail.com">
+        <i data-lucide="mail" class="footer-icon"></i>
+        kontakt@twojmail.pl
+      </a>
+
+      <a class="footer-link" href="tel:+48123456789">
+        <i data-lucide="phone" class="footer-icon"></i>
+        +48 123 456 789
+      </a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p class="small">© <span id="year"></span> Stodoła Daleko od Szosy</p>
+    <p class="small"><a href="#top">Do góry</a></p>
+  </div>
+</footer>
+
+  <script src="js/main.js"></script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  lucide.createIcons();
+</script>
+
+
+</body>
+</html>
